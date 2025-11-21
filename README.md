@@ -1,11 +1,11 @@
 # Actividad 10: Patrones de Diseño
 
-Este proyecto es un ejemplo de sistema Smart Home implementado en Python.
+Este proyecto es un ejemplo de sistema inteligente de casa en python
 
-## Estudiante
+//Estudiante
 MARCELO VALLEJOS TINTA
 
-## Descripción
+//Descripción
 El sistema simula un hub central que controla focos y aires acondicionados.
 Usa 3 patrones de diseño:
 1. Factory Method (Para crear los dispositivos)
@@ -14,4 +14,5 @@ Usa 3 patrones de diseño:
 
 ## Cómo ejecutar
 Tener instalado Python y correr:
-python smart_home.py
+
+SistemaInteligenteCasa.py
